@@ -1,0 +1,35 @@
+# --- Виртуальное окружение и Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.python-version
+
+# --- Секреты и настройки окружения (КРИТИЧЕСКИ ВАЖНО!) ---
+.env
+.env.local
+.env.*.local
+
+# --- Тестирование и линтеры ---
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Базы данных (локальные файлы, если есть) ---
+*.sqlite3
+*.db
+
+# --- Настройки редакторов (VS Code, PyCharm) ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Операционные системы ---
+.DS_Store
+Thumbs.db
+
+.vs/
+*.pyproj
