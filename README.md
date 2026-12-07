@@ -15,16 +15,17 @@ Pulse — это пет-проект, созданный для демонстр
 * Тестирование (Pytest + HTTPX)
 * Секретный вход администратора в Swagger UI
 
-СТЕК ТЕХНОЛОГИЙ:
-Язык: Python 3.12
-Фреймворк: FastAPI
-База данных: PostgreSQL (в Docker)
-ORM: SQLAlchemy 2.0 (async)
-Валидация: Pydantic v2
-Миграции: Alembic
-Тестирование: Pytest, pytest-asyncio, httpx
-Менеджер пакетов: uv
-Контейнеризация: Docker, Docker Compose
+**СТЕК ТЕХНОЛОГИЙ:**
+
+* Язык: Python 3.12
+* Фреймворк: FastAPI
+* База данных: PostgreSQL (в Docker)
+* ORM: SQLAlchemy 2.0 (async)
+* Валидация: Pydantic v2
+* Миграции: Alembic
+* Тестирование: Pytest, pytest-asyncio, httpx
+* Менеджер пакетов: uv
+* Контейнеризация: Docker, Docker Compose
 
 ДЛЯ НАЧАЛА РАБОТЫ С ПРОЕКТОМ
 
